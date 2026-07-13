@@ -1,0 +1,8 @@
+{
+  "whatsappNumber": "+919999999999",
+  "welcomeMessage": "Hi Wassup Footwears! I would like to inquire about the *{productName}* in size *{selectedSize}* and color *{selectedColor}*. Here is the product image URL for reference: {productImage}",
+  "storeName": "Wassup Footwears",
+  "address": "123 Sneaker Lane, Style Hub, India",
+  "instagramUrl": "https://instagram.com",
+  "facebookUrl": "https://facebook.com"
+}

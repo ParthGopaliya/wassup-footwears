@@ -1,0 +1,6 @@
+{
+  "name": "Wassup Footwears",
+  "description": "Stylish catalog website for Wassup Footwears, featuring a fully-functional seller admin dashboard, stock management, and interactive size-specific WhatsApp inquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

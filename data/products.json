@@ -1,0 +1,137 @@
+[
+  {
+    "id": "prod-1",
+    "name": "Wassup Retro-Glow",
+    "price": 3499,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&q=80&w=600",
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10",
+      "UK 11"
+    ],
+    "description": "Throw back to the golden era of streetwear with modern cushioning. Wassup Retro-Glow combines premium suede overlays with breathable mesh and subtle reflective details that catch the light at night.",
+    "colors": [
+      "Scarlet Red",
+      "Classic Black",
+      "Midnight Navy"
+    ],
+    "stockStatus": "In Stock",
+    "category": "Men",
+    "createdAt": "2026-07-13T18:47:50.567Z"
+  },
+  {
+    "id": "prod-2",
+    "name": "Wassup Street-Rider Classic",
+    "price": 3999,
+    "image": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&q=80&w=600",
+    "sizes": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "description": "Designed for the concrete jungle. Built with a responsive high-density midsole and highly durable vulcanized rubber outsole. Features a sleek cyberpunk color profile for an unmistakable street vibe.",
+    "colors": [
+      "Neon Volt",
+      "Cool Grey",
+      "Chalk White"
+    ],
+    "stockStatus": "Low Stock",
+    "category": "Men",
+    "createdAt": "2026-07-13T18:47:50.567Z"
+  },
+  {
+    "id": "prod-3",
+    "name": "Wassup Pastel Cloud",
+    "price": 2999,
+    "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&q=80&w=600",
+    "sizes": [
+      "UK 4",
+      "UK 5",
+      "UK 6",
+      "UK 7",
+      "UK 8"
+    ],
+    "description": "Walk on clouds. Extremely lightweight athletic sneakers crafted with premium memory-foam insoles and a flexible knit upper. Adorned with a beautiful pastel color gradient that matches any casual fit.",
+    "colors": [
+      "Cotton Candy",
+      "Mint Sage",
+      "Lavender Haze"
+    ],
+    "stockStatus": "In Stock",
+    "category": "Women",
+    "createdAt": "2026-07-13T18:47:50.567Z"
+  },
+  {
+    "id": "prod-4",
+    "name": "Wassup Gold-Coast Comfort",
+    "price": 4499,
+    "image": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&q=80&w=600",
+    "sizes": [
+      "UK 5",
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "description": "Effortless luxury. Crafted with butter-soft nubuck leather, accented with brass gold details. Features a dual-density footbed for long walks by the beach or bustling city streets.",
+    "colors": [
+      "Mustard Yellow",
+      "Rich Tan",
+      "Off-White"
+    ],
+    "stockStatus": "In Stock",
+    "category": "Unisex",
+    "createdAt": "2026-07-13T18:47:50.567Z"
+  },
+  {
+    "id": "prod-5",
+    "name": "Wassup Cyberpunk High-Top",
+    "price": 4999,
+    "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&q=80&w=600",
+    "sizes": [
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10",
+      "UK 11"
+    ],
+    "description": "Make a bold statement. Waterproof high-top design featuring dynamic strap lock buckles and a robust tactical sole. Engineered with high ankle support for rugged comfort and durability.",
+    "colors": [
+      "Stealth Black",
+      "Crimson Edge",
+      "Desert Sand"
+    ],
+    "stockStatus": "Low Stock",
+    "category": "Men",
+    "createdAt": "2026-07-13T18:47:50.567Z"
+  },
+  {
+    "id": "prod-6",
+    "name": "Wassup Kids Aero-Lite",
+    "price": 1999,
+    "image": "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?auto=format&fit=crop&q=80&w=600",
+    "sizes": [
+      "UK 11K",
+      "UK 12K",
+      "UK 13K",
+      "UK 1",
+      "UK 2",
+      "UK 3"
+    ],
+    "description": "Flexible, durable, and playful. Made specifically for tiny active feet with hook-and-loop adjustable straps, reinforced rubber toe-cap, and ultra-flexible light soles that won't mark school floors.",
+    "colors": [
+      "Electric Blue",
+      "Hot Pink",
+      "Lego Orange"
+    ],
+    "stockStatus": "In Stock",
+    "category": "Kids",
+    "createdAt": "2026-07-13T18:47:50.567Z"
+  }
+]
